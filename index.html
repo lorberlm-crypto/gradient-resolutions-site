@@ -361,7 +361,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     font-size: 13px;
     font-weight: 500;
     white-space: nowrap;
+    text-decoration: none;
+    display: inline-block;
   }
+  .workbook-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .workbook-btn-alt { background: var(--teal); }
 
   footer {
     background: var(--navy);
@@ -505,15 +509,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <div class="workbook-strip">
-  <a href="workbook.html" style="text-decoration:none;color:inherit;">
   <div class="workbook-card">
     <div class="workbook-text">
       <strong>Not ready to talk to anyone yet? Start here.</strong>
-      <span>Your Co-Parenting Plan Blueprint — a step-by-step workbook for parents.</span>
+      <span><a href="workbook.html" style="color:inherit;">Your Co-Parenting Plan Blueprint</a> — a step-by-step workbook for parents. Get the print book or the web app.</span>
     </div>
-    <div class="workbook-btn">Get the workbook →</div>
+    <div class="workbook-btns">
+      <a href="https://a.co/d/0cxBc4TS" target="_blank" rel="noopener" class="workbook-btn">Buy the book on Amazon →</a>
+      <a href="https://payhip.com/b/KTAUa" target="_blank" rel="noopener" class="workbook-btn workbook-btn-alt">Get the web app →</a>
+    </div>
   </div>
-  </a>
 </div>
 
 <footer>
