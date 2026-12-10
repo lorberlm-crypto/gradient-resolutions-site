@@ -47,6 +47,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .card ul, .card ol { margin: 0 0 14px; padding-left: 22px; font-size: 15px; color: #333; }
   .card li { margin-bottom: 7px; }
   .label { font-weight: 600; color: var(--navy); }
+  .tag-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 18px; }
+  .tag { font-family: 'Work Sans', sans-serif; font-size: 13px; padding: 6px 14px; border-radius: 18px; border: 1.5px solid var(--teal); background: white; color: var(--navy); cursor: pointer; }
+  .tag:hover { background: #E8F6F6; }
+  .tag.active { background: var(--teal); color: white; }
   .callout { background: var(--grey-bg); border-left: 4px solid var(--orange-dark); border-radius: 4px; padding: 14px 18px; margin: 16px 0; font-size: 14.5px; color: #333; }
   .callout p:last-child { margin-bottom: 0; }
   .callout.teal { border-left-color: var(--teal); }
@@ -113,10 +117,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h1>Notes from the work</h1>
 <p class="lede">My monthly newsletter: reflections on mediation, parent coordination, and what I'm learning in the room.</p></div>
 <div class="section">
-<div class="callout" style="margin:0 0 6px;"><p><span class="label">Draft for Laura's review.</span> Remove this box before publishing.</p></div>
-<div class="card"><h2>Issues</h2><ul><li><a href="#november-2026">November 2026: From best interests to goodness of fit</a></li><li><a href="#october-2026">October 2026: More than a deal: Motivational Interviewing, transformative mediation, and real progress</a></li><li><a href="#september-2026">September 2026: I'm your pinch hitter: here's what that actually means</a></li></ul>
+<div class="card"><h2>Browse by topic</h2>
+<div class="tag-bar" role="group" aria-label="Filter by topic"><button type="button" class="tag active" data-tag="all" aria-pressed="true">All</button><button type="button" class="tag" data-tag="temperament" aria-pressed="false">Temperament</button><button type="button" class="tag" data-tag="exchange-recipes" aria-pressed="false">Exchange Recipes</button><button type="button" class="tag" data-tag="parenting-plans" aria-pressed="false">Parenting plans</button><button type="button" class="tag" data-tag="motivational-interviewing" aria-pressed="false">Motivational Interviewing</button><button type="button" class="tag" data-tag="mediation-practice" aria-pressed="false">Mediation practice</button><button type="button" class="tag" data-tag="courts" aria-pressed="false">Courts &amp; judges</button><button type="button" class="tag" data-tag="guardianship" aria-pressed="false">Guardianship</button><button type="button" class="tag" data-tag="parent-coordination" aria-pressed="false">Parent coordination</button><button type="button" class="tag" data-tag="referrals" aria-pressed="false">Referrals</button><button type="button" class="tag" data-tag="workbook" aria-pressed="false">Workbook</button><button type="button" class="tag" data-tag="training" aria-pressed="false">Training</button></div>
+<h3>Issues</h3><ul><li data-tags="temperament exchange-recipes parenting-plans workbook training"><a href="#november-2026">November 2026: From best interests to goodness of fit</a></li><li data-tags="motivational-interviewing courts guardianship mediation-practice"><a href="#october-2026">October 2026: More than a deal: Motivational Interviewing, transformative mediation, and real progress</a></li><li data-tags="referrals parent-coordination workbook"><a href="#september-2026">September 2026: I'm your pinch hitter: here's what that actually means</a></li></ul>
 </div>
-<div class="card" id="november-2026"><p class="fine" style="font-style:normal;">November 2026</p>
+<div class="card entry" id="november-2026" data-tags="temperament exchange-recipes parenting-plans workbook training"><p class="fine" style="font-style:normal;">November 2026</p>
 <h2>From best interests to goodness of fit</h2>
 <h3>The shift</h3>
 <p>For a long time, our field has asked what is in the child's best interests. That question still matters. But &ldquo;best interests&rdquo; is a Rorschach blot: two caring parents can look at the same child in the same moment and see very different answers.</p>
@@ -138,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h3>Looking ahead: a training for coaches and therapists</h3>
 <p>Next, I'm exploring a training for coaches, therapists, and other professionals who work with separating families. It would teach temperament charting and exchange recipe creation, so these professionals can help parents build their own recipes. If you'd be interested in a short poll or a brief interview, email <a href="mailto:Laura@GradientResolutions.com">Laura@GradientResolutions.com</a>.</p>
 </div>
-<div class="card" id="october-2026"><p class="fine" style="font-style:normal;">October 2026</p>
+<div class="card entry" id="october-2026" data-tags="motivational-interviewing courts guardianship mediation-practice"><p class="fine" style="font-style:normal;">October 2026</p>
 <h2>More than a deal: Motivational Interviewing, transformative mediation, and real progress</h2>
 <h3>Ending where we end</h3>
 <p>I've spent the last few weeks going deep on something that's been quietly changing how I think about my work: Motivational Interviewing, and a related approach called transformative mediation.</p>
@@ -160,7 +165,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>The short version: researchers can now measure something like physical trust between two people in a room, with heart rate and skin conductance rising and falling together as a relationship builds. The more a client feels understood, the more their body synchronizes with the person sitting across from them. And there's early research suggesting that kind of synchrony doesn't happen instantly. It takes time, and more than one meeting.</p>
 <p>I don't have this fully worked out yet. But it's got me looking harder at something I already suspected from the room: that a single two-to-three-hour mediation session may simply not be enough time for two adversarial parties to build the kind of trust that produces real movement.</p>
 </div>
-<div class="card" id="september-2026"><p class="fine" style="font-style:normal;">September 2026</p>
+<div class="card entry" id="september-2026" data-tags="referrals parent-coordination workbook"><p class="fine" style="font-style:normal;">September 2026</p>
 <h2>I'm your pinch hitter: here's what that actually means</h2>
 <p>If you've seen this language on my site or heard me use it in conversation, you've probably gotten the gist: I'm not trying to be your client's divorce attorney, their full-service mediator, or their therapist for the next two years. I'm the person you bring in for a specific, high-stakes moment in a case, and then I get out of the way.</p>
 <p>But &ldquo;pinch hitter&rdquo; is more than a catchy line, and I think it's worth spelling out exactly what it means for the kinds of cases that land on your desk.</p>
@@ -191,5 +196,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   Gradient Resolutions · GradientResolutions.com · <a href="mailto:Laura@GradientResolutions.com">Laura@GradientResolutions.com</a> · 858.522.0667<br>
   <a href="faq.html">FAQ</a> · <a href="talks.html">Talks &amp; media</a> · <a href="journal.html">Journal</a> · <a href="professionals.html">For professionals</a> · <a href="childrens-bill-of-rights.html">Children's Bill of Rights</a>
 </footer>
+<script>
+(function(){
+  var btns=document.querySelectorAll('.tag'), items=document.querySelectorAll('.entry, li[data-tags]');
+  function apply(tag){
+    btns.forEach(function(b){var on=b.dataset.tag===tag;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on);});
+    items.forEach(function(el){el.style.display=(tag==='all'||el.dataset.tags.split(' ').indexOf(tag)>-1)?'':'none';});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.tag);history.replaceState(null,'',b.dataset.tag==='all'?location.pathname:'#topic-'+b.dataset.tag);});});
+  var m=location.hash.match(/^#topic-(.+)$/); if(m) apply(m[1]);
+})();
+</script>
 </body>
 </html>
